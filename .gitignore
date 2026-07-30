@@ -1,7 +1,9 @@
-*.status
-
 logs/
 archive/
+
+*.log
+*.gz
+*.status
 
 __pycache__/
 *.pyc

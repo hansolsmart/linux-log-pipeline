@@ -1,3 +1,0 @@
-hello linux
-hello ubuntu
-hello nano
