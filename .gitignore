@@ -1,0 +1,7 @@
+*.status
+
+logs/
+archive/
+
+__pycache__/
+*.pyc
